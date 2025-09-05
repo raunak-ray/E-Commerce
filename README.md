@@ -1,12 +1,14 @@
 # 🛍️ Simple E-Commerce Landing Page
 
-**[Live Demo](#)** <!-- Replace # with your live demo link -->
+**[Live Demo](https://e-commerce-rr.netlify.app/)** <!-- Replace # with your live demo link -->
 
 ---
 
 ## 📌 About
-A simple **e-commerce landing page** built with **HTML, CSS, and JavaScript**.  
-It showcases product cards, banners, and basic UI components — no frameworks, just vanilla code.
+This project is a **modern e-commerce landing page** built entirely with **HTML, CSS, and JavaScript (no frameworks, no libraries)**.  
+It’s designed to be **lightweight, responsive, and easy to customize**, making it a perfect starter template for anyone looking to create an online store or practice front-end development.  
+
+The page includes a hero banner, product showcases, promotional sections, and a clean footer with contact and social links. Every component is built from scratch to demonstrate core **front-end fundamentals**.
 
 ---
 
@@ -17,6 +19,7 @@ It showcases product cards, banners, and basic UI components — no frameworks, 
 ├── style.css        # Stylesheet
 ├── script.js        # JavaScript for interactivity
 └── img/             # Images and assets
+.
 
 ---
 
@@ -24,4 +27,3 @@ It showcases product cards, banners, and basic UI components — no frameworks, 
 - HTML5  
 - CSS3  
 - JavaScript (Vanilla)  
-
